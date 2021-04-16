@@ -12,6 +12,7 @@ Installing a new profile for Fabric allows you to easily switch between fabric a
 
 # Step 4: Now here's the important part. Change the "Game Directory" To this new folder you created. Then hit "Create", and run the installation once
 (Make sure you've selected fabric as the version too)
+
 ![](https://i.imgur.com/dGEWYK5.png)
 
 Once minecraft reaches the title screen, close it again. You've now created a seperate fabric installation. Your mods folder will be located inside of the new folder you created. Enjoy.
