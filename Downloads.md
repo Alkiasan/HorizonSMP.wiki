@@ -16,6 +16,6 @@ https://www.mediafire.com/file/l300o0lcymovgic/Resource_Packs.zip/file
 https://www.mediafire.com/file/oqgk4xm70xmh5ic/Enhanced_Default_v1.12.zip/file
 
 ## RP Resource Pack
-Coming Soon!
+https://www.mediafire.com/file/vu3wyplhzrppci9/ServerPack_%25281%2529.zip/file
 
 
