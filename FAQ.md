@@ -3,7 +3,7 @@ RP is **Completely optional.** The main rules we go by in RP is not effecting pe
 
 # I have an issue involving crashing/disconnecting
 First of all, I'm shocked you went to the wiki for this.
-Second of all, send me your latest.log located in .minecraft/logs/latest.log.
+Second of all, send me your latest.log located in .minecraft/logs/latest.log and a screenshot of your mods folder.
 
 # When will RP happen/I want RP.
 Just ask.
