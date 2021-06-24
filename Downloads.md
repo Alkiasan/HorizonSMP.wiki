@@ -1,10 +1,10 @@
 # Download the required Mods:
-https://www.mediafire.com/file/59erdijk0u7vj00/mods-170521.zip/file
+https://www.mediafire.com/file/g2b7hd04inczdr1/Mods_23_06_19_-_Crimsonia.zip/file
 
 # Optional Downloads:
 
 ## Clientside mods
-https://www.mediafire.com/file/w6ulq4ykwlblfni/Client_Options.zip/file
+Check mod-resources on discord
 
 ## Extra Emotes
 https://www.mediafire.com/file/a5uc86t978x9hex/emotes_-_Copy.zip/file
@@ -16,6 +16,6 @@ https://www.mediafire.com/file/l300o0lcymovgic/Resource_Packs.zip/file
 https://www.mediafire.com/file/oqgk4xm70xmh5ic/Enhanced_Default_v1.12.zip/file
 
 ## RP Resource Pack
-https://www.mediafire.com/file/vu3wyplhzrppci9/ServerPack_%25281%2529.zip/file
+Check #optional-resource-packs on discord
 
 
