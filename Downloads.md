@@ -1,5 +1,10 @@
-# Download the required Mods:
-https://www.mediafire.com/file/g2b7hd04inczdr1/Mods_23_06_19_-_Crimsonia.zip/file
+# Low-End Modpack:
+https://drive.google.com/file/d/1Js7KVjlSnJjIaRqGGeigQ2iJa6OHMYhm/view?usp=sharing
+Includes:
+All required mods
+Sodium, FerriteCore and LazyDFU for optimisation
+
+# High-End Modpack: Coming Soon
 
 # Optional Downloads:
 
