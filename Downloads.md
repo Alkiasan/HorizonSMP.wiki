@@ -4,7 +4,17 @@ Includes:
 All required mods
 Sodium, FerriteCore and LazyDFU for optimisation
 
-# High-End Modpack: Coming Soon
+# High-End Modpack
+https://drive.google.com/file/d/1mVXHJPG2HvN_K_LlaNulzNGLAo0B5f2y/view?usp=sharing
+Includes:
+All required mods
+Sodium, FerriteCore and LazyDFU for optimisation
+Removal of Cullleaves
+CustomSplashScreen
+Enchantment Descriptions
+Mambience
+Illuminations
+
 
 # Optional Downloads:
 
