@@ -1,5 +1,5 @@
 # Low-End Modpack:
-https://drive.google.com/file/d/1Js7KVjlSnJjIaRqGGeigQ2iJa6OHMYhm/view?usp=sharing
+https://drive.google.com/file/d/1SSDVAwM8ivFxDSD69VQUlBy_Z1hUhzwr/view?usp=sharing
 Includes:
 All required mods
 Sodium, FerriteCore and LazyDFU for optimisation
