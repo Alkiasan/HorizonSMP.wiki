@@ -5,7 +5,7 @@ All required mods
 Sodium, FerriteCore and LazyDFU for optimisation
 
 # High-End Modpack
-https://drive.google.com/file/d/1mVXHJPG2HvN_K_LlaNulzNGLAo0B5f2y/view?usp=sharing
+https://drive.google.com/file/d/1xgvk4nUtCT3FKaOSdfhSF3JlxlnObDV5/view?usp=sharing
 Includes:
 All required mods
 Sodium, FerriteCore and LazyDFU for optimisation
