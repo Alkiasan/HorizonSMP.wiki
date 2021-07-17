@@ -31,6 +31,6 @@ https://www.mediafire.com/file/l300o0lcymovgic/Resource_Packs.zip/file
 https://www.mediafire.com/file/oqgk4xm70xmh5ic/Enhanced_Default_v1.12.zip/file
 
 ## RP Resource Pack
-Check #optional-resource-packs on discord
+https://drive.google.com/file/d/12b35bpyICHciHI4crGWZ3wm-HUDP5MM8/view?usp=sharing
 
 
