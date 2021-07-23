@@ -1,11 +1,11 @@
 # Low-End Modpack:
-https://drive.google.com/file/d/1SSDVAwM8ivFxDSD69VQUlBy_Z1hUhzwr/view?usp=sharing
+https://drive.google.com/file/d/1s7qap-zJGuDW4Y68Uc_fChEmKDVm5rJe/view?usp=sharing
 Includes:
 All required mods
 Sodium, FerriteCore and LazyDFU for optimisation
 
 # High-End Modpack
-https://drive.google.com/file/d/1xgvk4nUtCT3FKaOSdfhSF3JlxlnObDV5/view?usp=sharing
+https://drive.google.com/file/d/1sqHD84eP4LfMTbx32V0qQ2RuciMiNH9P/view?usp=sharing
 Includes:
 All required mods
 Sodium, FerriteCore and LazyDFU for optimisation
