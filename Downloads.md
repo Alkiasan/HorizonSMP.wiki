@@ -24,13 +24,6 @@ Check mod-resources on discord
 ## Extra Emotes
 https://www.mediafire.com/file/a5uc86t978x9hex/emotes_-_Copy.zip/file
 
-## Alkia's Resource packs:
-https://www.mediafire.com/file/l300o0lcymovgic/Resource_Packs.zip/file
-
-## Alkia's Shader pack:
-https://www.mediafire.com/file/oqgk4xm70xmh5ic/Enhanced_Default_v1.12.zip/file
-
 ## RP Resource Pack
-https://drive.google.com/file/d/12b35bpyICHciHI4crGWZ3wm-HUDP5MM8/view?usp=sharing
-
+https://drive.google.com/file/d/1Jcx94SlScMitOPPq0i2qfdGnJUnpnwLA/view?usp=sharing
 
