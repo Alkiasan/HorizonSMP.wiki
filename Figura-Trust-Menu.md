@@ -12,3 +12,7 @@ Navigate to the "Trust Menu" button on the top right.
 ##Step 3
 Drag the player that you want to see the model of's name from "Untrusted" to "Friend" (See Below)
 ![](https://images-ext-2.discordapp.net/external/HsuoQ7qhCRRQEjsR8xHAXPCGO-aHez3acic_TtZIBTw/https/i.gyazo.com/79455f2747d4a335ddf0b2d0065a300e.gif)
+
+##Step 4
+You should now be able to see other's avatars. If avatars are still showing incorrectly, hit the Reload button to refresh everybody's avatars.
+https://media.discordapp.net/attachments/382251025614241792/870812438411493426/unknown.png?width=1703&height=910
