@@ -15,4 +15,4 @@ Drag the player that you want to see the model of's name from "Untrusted" to "Fr
 
 ##Step 4
 You should now be able to see other's avatars. If avatars are still showing incorrectly, hit the Reload button to refresh everybody's avatars.
-https://media.discordapp.net/attachments/382251025614241792/870812438411493426/unknown.png?width=1703&height=910
+![](https://media.discordapp.net/attachments/382251025614241792/870812438411493426/unknown.png?width=1703&height=910)
