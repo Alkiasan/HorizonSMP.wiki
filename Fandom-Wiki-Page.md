@@ -1,0 +1,1 @@
+[HorizonSMP Wifi](https://horizonsmp.fandom.com/wiki/HorizonSMP_Wiki#Important_articles)
