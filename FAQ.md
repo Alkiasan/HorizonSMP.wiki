@@ -14,6 +14,3 @@ I'm always down to RP as long as I'm online and not swamped with Uni work.
 # What can I do to help out?
 If you don't mind spoilers, you can become a builder.
 Or if you want to donate money, I posted a Ko-Fi link in announcements a while back.
-
-# Did Mari lose a canon life from shitting in the fountain?
-yes
